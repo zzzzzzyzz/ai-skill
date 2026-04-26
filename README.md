@@ -1,0 +1,2 @@
+# ai-skill
+personal skills
